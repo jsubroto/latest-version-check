@@ -16,7 +16,7 @@ Auto-updated daily by GitHub Actions. Commits land only when a version actually 
 tool    latest   releaseDate  eolDate   
 ======  =======  ===========  ==========
 nodejs  26.14.0  2026-05-05   2029-04-30
-python  3.15.2   2026-10-09   2031-10-31
+python  3.15.3   2026-10-09   2031-10-31
 nextjs  16.5.1   2025-10-22   2027-10-22
 react   19.3.1   2024-12-05
 ```
